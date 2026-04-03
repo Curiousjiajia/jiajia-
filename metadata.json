@@ -1,0 +1,5 @@
+{
+  "name": "Tetris Master",
+  "description": "A classic Tetris game built with React, Tailwind CSS, and Framer Motion.",
+  "requestFramePermissions": []
+}
